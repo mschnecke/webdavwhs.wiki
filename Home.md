@@ -1,6 +1,8 @@
 ### Installation
 WebDAV for WHS will be distributed as Add-in package with a .wssx extension. The package contains a Windows Installer package that installs all necessary server role features and add-in files.
 
+![](https://github.com/mschnecke/webdavwhs/blob/master/Docs/webdavwhs_01.png)
+
 Following server role features will be installed:
 * IIS-WebDAV
 * IIS-URLAuthorization
